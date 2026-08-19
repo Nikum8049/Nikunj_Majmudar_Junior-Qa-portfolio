@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./qa-portfolio-banner.png" alt="Nikunj Majmudar - Junior QA Engineer Portfolio" width="100%">
+</p>
 # Junior QA Engineer Portfolio
 
 ## Nikunj Majmudar
