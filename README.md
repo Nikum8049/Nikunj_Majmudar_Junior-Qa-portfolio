@@ -8,7 +8,7 @@
 **Junior QA Engineer \| Manual Testing \| API Testing \| Web & Mobile
 Testing \| Automation**
 
-> 1.7+ years of hands-on QA experience, focused on finding defects
+> 1.8 years of hands-on QA experience, focused on finding defects
 > early, validating critical workflows, and delivering reliable web and
 > mobile applications.
 
@@ -16,7 +16,7 @@ Testing \| Automation**
 
 ## 👋 About Me
 
-I am a Junior QA Engineer with **1.7+ years of experience** in software
+I am a Junior QA Engineer with **1.8 years of experience** in software
 testing across web, mobile, and API-based applications.
 
 My day-to-day QA work includes understanding requirements, preparing
@@ -247,16 +247,28 @@ business-critical, and risk-based scenarios.
 **Bachelor of Computer Applications (BCA)**\
 Graduated: February 2013
 
+**Certificate of Software Testing in Manual and Automation**\
+November 2024
+
 ------------------------------------------------------------------------
 
 ## 📫 Connect With Me
 
 **Location:** Surat, Gujarat, India
 
--   LinkedIn: \[Add your LinkedIn profile URL\]
--   GitHub: \[Add your GitHub profile URL\]
--   Email: \[Add your professional email\]
+## 🤝 Connect With Me
 
+<p align="left">
+  <a href="mailto:nikummajmudar@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/nikunj-majmudar-a261a8305" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Nikum8049/Nikunj_Majmudar_Junior-Qa-portfolio" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 ------------------------------------------------------------------------
 
 ## ⭐ Portfolio Goal
